@@ -1,12 +1,12 @@
 {
-  "name": "NewtonsApple",
-  "short_name": "NewtonsApple",
+  "name": "ZeroTutor",
+  "short_name": "ZeroTutor",
   "description": "Yapay zeka destekli kişiselleştirilmiş matematik öğrenme platformu.",
   "lang": "tr",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#1E3A32",
-  "theme_color": "#FCFBF6",
+  "background_color": "#1F3FD0",
+  "theme_color": "#F3F5FA",
   "icons": [
     {
       "src": "/icons/android-chrome-192x192.png",
